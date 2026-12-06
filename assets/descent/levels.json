@@ -1,0 +1,1298 @@
+{
+ "objects": [
+  {
+   "name": "board",
+   "material": "board",
+   "centre": [
+    0.0,
+    0.76,
+    0.0
+   ],
+   "scale": 7.5,
+   "position": {
+    "offset": 0,
+    "length": 12,
+    "type": "int16"
+   },
+   "normal": {
+    "offset": 24,
+    "length": 12,
+    "type": "int16"
+   },
+   "index": {
+    "offset": 48,
+    "length": 6,
+    "type": "uint16"
+   },
+   "uv": {
+    "offset": 60,
+    "length": 8,
+    "type": "float32"
+   }
+  },
+  {
+   "name": "boot_a",
+   "material": "cable_a",
+   "centre": [
+    -5.856379,
+    1.206,
+    -8.526811
+   ],
+   "scale": 3.90637868642807,
+   "position": {
+    "offset": 92,
+    "length": 6204,
+    "type": "int16"
+   },
+   "normal": {
+    "offset": 12500,
+    "length": 6204,
+    "type": "int16"
+   },
+   "index": {
+    "offset": 24908,
+    "length": 7056,
+    "type": "uint16"
+   },
+   "light": {
+    "offset": 39020,
+    "length": 2068,
+    "type": "uint8"
+   }
+  },
+  {
+   "name": "boot_b",
+   "material": "cable_b",
+   "centre": [
+    -7.351811,
+    1.206,
+    -10.083748
+   ],
+   "scale": 7.801810801029205,
+   "position": {
+    "offset": 41088,
+    "length": 6204,
+    "type": "int16"
+   },
+   "normal": {
+    "offset": 53496,
+    "length": 6204,
+    "type": "int16"
+   },
+   "index": {
+    "offset": 65904,
+    "length": 7056,
+    "type": "uint16"
+   },
+   "light": {
+    "offset": 80016,
+    "length": 2068,
+    "type": "uint8"
+   }
+  },
+  {
+   "name": "boot_c",
+   "material": "cable_c",
+   "centre": [
+    -7.308747,
+    1.206,
+    -7.116375
+   ],
+   "scale": 10.958747148513794,
+   "position": {
+    "offset": 82084,
+    "length": 6204,
+    "type": "int16"
+   },
+   "normal": {
+    "offset": 94492,
+    "length": 6204,
+    "type": "int16"
+   },
+   "index": {
+    "offset": 106900,
+    "length": 7056,
+    "type": "uint16"
+   },
+   "light": {
+    "offset": 121012,
+    "length": 2068,
+    "type": "uint8"
+   }
+  },
+  {
+   "name": "button",
+   "material": "button",
+   "centre": [
+    3.355911,
+    9.326874,
+    -20.285263
+   ],
+   "scale": 13.80796480178833,
+   "position": {
+    "offset": 123080,
+    "length": 5898,
+    "type": "int16"
+   },
+   "normal": {
+    "offset": 134876,
+    "length": 5898,
+    "type": "int16"
+   },
+   "index": {
+    "offset": 146672,
+    "length": 11220,
+    "type": "uint16"
+   },
+   "light": {
+    "offset": 169112,
+    "length": 1966,
+    "type": "uint8"
+   }
+  },
+  {
+   "name": "cable_a",
+   "material": "cable_a",
+   "centre": [
+    -5.273785,
+    0.809136,
+    -9.668391
+   ],
+   "scale": 2.9785964488983154,
+   "position": {
+    "offset": 171080,
+    "length": 2061,
+    "type": "int16"
+   },
+   "normal": {
+    "offset": 175204,
+    "length": 2061,
+    "type": "int16"
+   },
+   "index": {
+    "offset": 179328,
+    "length": 3660,
+    "type": "uint16"
+   },
+   "uv": {
+    "offset": 186648,
+    "length": 1374,
+    "type": "float32"
+   },
+   "light": {
+    "offset": 192144,
+    "length": 687,
+    "type": "uint8"
+   }
+  },
+  {
+   "name": "cable_b",
+   "material": "cable_b",
+   "centre": [
+    -29.913592,
+    0.795217,
+    -33.787175
+   ],
+   "scale": 30.11748644709587,
+   "position": {
+    "offset": 192832,
+    "length": 4902,
+    "type": "int16"
+   },
+   "normal": {
+    "offset": 202636,
+    "length": 4902,
+    "type": "int16"
+   },
+   "index": {
+    "offset": 212440,
+    "length": 8760,
+    "type": "uint16"
+   },
+   "uv": {
+    "offset": 229960,
+    "length": 3268,
+    "type": "float32"
+   },
+   "light": {
+    "offset": 243032,
+    "length": 1634,
+    "type": "uint8"
+   }
+  },
+  {
+   "name": "cable_c",
+   "material": "cable_c",
+   "centre": [
+    0.022751,
+    0.793704,
+    -9.630339
+   ],
+   "scale": 62.03525161743164,
+   "position": {
+    "offset": 244668,
+    "length": 4902,
+    "type": "int16"
+   },
+   "normal": {
+    "offset": 254472,
+    "length": 4902,
+    "type": "int16"
+   },
+   "index": {
+    "offset": 264276,
+    "length": 8760,
+    "type": "uint16"
+   },
+   "uv": {
+    "offset": 281796,
+    "length": 3268,
+    "type": "float32"
+   },
+   "light": {
+    "offset": 294868,
+    "length": 1634,
+    "type": "uint8"
+   }
+  },
+  {
+   "name": "clip",
+   "material": "knob",
+   "centre": [
+    -4.3,
+    1.81151,
+    2.0
+   ],
+   "scale": 0.9115102887153625,
+   "position": {
+    "offset": 296504,
+    "length": 864,
+    "type": "int16"
+   },
+   "normal": {
+    "offset": 298232,
+    "length": 864,
+    "type": "int16"
+   },
+   "index": {
+    "offset": 299960,
+    "length": 972,
+    "type": "uint16"
+   },
+   "light": {
+    "offset": 301904,
+    "length": 288,
+    "type": "uint8"
+   }
+  },
+  {
+   "name": "die",
+   "material": "die",
+   "centre": [
+    1.6,
+    0.894,
+    0.6
+   ],
+   "scale": 0.3999999910593033,
+   "position": {
+    "offset": 302192,
+    "length": 12,
+    "type": "int16"
+   },
+   "normal": {
+    "offset": 302216,
+    "length": 12,
+    "type": "int16"
+   },
+   "index": {
+    "offset": 302240,
+    "length": 6,
+    "type": "uint16"
+   },
+   "uv": {
+    "offset": 302252,
+    "length": 8,
+    "type": "float32"
+   }
+  },
+  {
+   "name": "fascia",
+   "material": "fascia",
+   "centre": [
+    3.243888,
+    9.264872,
+    -20.850539
+   ],
+   "scale": 14.788588523864746,
+   "position": {
+    "offset": 302284,
+    "length": 288,
+    "type": "int16"
+   },
+   "normal": {
+    "offset": 302860,
+    "length": 288,
+    "type": "int16"
+   },
+   "index": {
+    "offset": 303436,
+    "length": 324,
+    "type": "uint16"
+   },
+   "light": {
+    "offset": 304084,
+    "length": 96,
+    "type": "uint8"
+   }
+  },
+  {
+   "name": "fr4",
+   "material": "fr4",
+   "centre": [
+    -4.226319,
+    0.4385,
+    -3.476319
+   ],
+   "scale": 11.726319313049316,
+   "position": {
+    "offset": 304180,
+    "length": 768,
+    "type": "int16"
+   },
+   "normal": {
+    "offset": 305716,
+    "length": 768,
+    "type": "int16"
+   },
+   "index": {
+    "offset": 307252,
+    "length": 684,
+    "type": "uint16"
+   },
+   "light": {
+    "offset": 308620,
+    "length": 256,
+    "type": "uint8"
+   }
+  },
+  {
+   "name": "glass",
+   "material": "glass",
+   "centre": [
+    -2.603723,
+    9.799017,
+    -22.588023
+   ],
+   "scale": 8.5230393409729,
+   "position": {
+    "offset": 308876,
+    "length": 432,
+    "type": "int16"
+   },
+   "normal": {
+    "offset": 309740,
+    "length": 432,
+    "type": "int16"
+   },
+   "index": {
+    "offset": 310604,
+    "length": 456,
+    "type": "uint16"
+   },
+   "light": {
+    "offset": 311516,
+    "length": 144,
+    "type": "uint8"
+   }
+  },
+  {
+   "name": "gold",
+   "material": "gold",
+   "centre": [
+    -2.87893,
+    0.89,
+    -1.669146
+   ],
+   "scale": 9.90893006324768,
+   "position": {
+    "offset": 311660,
+    "length": 25284,
+    "type": "int16"
+   },
+   "normal": {
+    "offset": 362228,
+    "length": 25284,
+    "type": "int16"
+   },
+   "index": {
+    "offset": 412796,
+    "length": 22272,
+    "type": "uint16"
+   },
+   "light": {
+    "offset": 457340,
+    "length": 8428,
+    "type": "uint8"
+   }
+  },
+  {
+   "name": "ic",
+   "material": "ic",
+   "centre": [
+    -2.868006,
+    0.896,
+    0.0
+   ],
+   "scale": 10.018005609512329,
+   "position": {
+    "offset": 465768,
+    "length": 4752,
+    "type": "int16"
+   },
+   "normal": {
+    "offset": 475272,
+    "length": 4752,
+    "type": "int16"
+   },
+   "index": {
+    "offset": 484776,
+    "length": 3396,
+    "type": "uint16"
+   },
+   "light": {
+    "offset": 491568,
+    "length": 1584,
+    "type": "uint8"
+   }
+  },
+  {
+   "name": "knob",
+   "material": "knob",
+   "centre": [
+    13.179191,
+    11.335234,
+    -17.701711
+   ],
+   "scale": 4.556260347366333,
+   "position": {
+    "offset": 493152,
+    "length": 5652,
+    "type": "int16"
+   },
+   "normal": {
+    "offset": 504456,
+    "length": 5652,
+    "type": "int16"
+   },
+   "index": {
+    "offset": 515760,
+    "length": 6480,
+    "type": "uint16"
+   },
+   "light": {
+    "offset": 528720,
+    "length": 1884,
+    "type": "uint8"
+   }
+  },
+  {
+   "name": "label",
+   "material": "silk",
+   "centre": [
+    3.483845,
+    8.966323,
+    -20.252978
+   ],
+   "scale": 13.49673843383789,
+   "position": {
+    "offset": 530604,
+    "length": 5472,
+    "type": "int16"
+   },
+   "normal": {
+    "offset": 541548,
+    "length": 5472,
+    "type": "int16"
+   },
+   "index": {
+    "offset": 552492,
+    "length": 5118,
+    "type": "uint16"
+   }
+  },
+  {
+   "name": "led_act",
+   "material": "led",
+   "centre": [
+    -5.419588,
+    1.327,
+    -3.714589
+   ],
+   "scale": 10.59958815574646,
+   "position": {
+    "offset": 562728,
+    "length": 1152,
+    "type": "int16"
+   },
+   "normal": {
+    "offset": 565032,
+    "length": 1152,
+    "type": "int16"
+   },
+   "index": {
+    "offset": 567336,
+    "length": 876,
+    "type": "uint16"
+   }
+  },
+  {
+   "name": "led_link",
+   "material": "led",
+   "centre": [
+    -5.731739,
+    1.581,
+    -8.456738
+   ],
+   "scale": 9.931738376617432,
+   "position": {
+    "offset": 569088,
+    "length": 648,
+    "type": "int16"
+   },
+   "normal": {
+    "offset": 570384,
+    "length": 648,
+    "type": "int16"
+   },
+   "index": {
+    "offset": 571680,
+    "length": 324,
+    "type": "uint16"
+   }
+  },
+  {
+   "name": "led_off",
+   "material": "plastic",
+   "centre": [
+    -3.676222,
+    1.581,
+    -5.670549
+   ],
+   "scale": 8.916222095489502,
+   "position": {
+    "offset": 572328,
+    "length": 216,
+    "type": "int16"
+   },
+   "normal": {
+    "offset": 572760,
+    "length": 216,
+    "type": "int16"
+   },
+   "index": {
+    "offset": 573192,
+    "length": 108,
+    "type": "uint16"
+   },
+   "light": {
+    "offset": 573408,
+    "length": 72,
+    "type": "uint8"
+   }
+  },
+  {
+   "name": "led_on",
+   "material": "led",
+   "centre": [
+    1.921191,
+    4.058022,
+    -6.197351
+   ],
+   "scale": 15.159129619598389,
+   "position": {
+    "offset": 573480,
+    "length": 576,
+    "type": "int16"
+   },
+   "normal": {
+    "offset": 574632,
+    "length": 576,
+    "type": "int16"
+   },
+   "index": {
+    "offset": 575784,
+    "length": 828,
+    "type": "uint16"
+   }
+  },
+  {
+   "name": "lid",
+   "material": "tin",
+   "centre": [
+    0.0,
+    0.015,
+    0.0
+   ],
+   "scale": 0.949999988079071,
+   "position": {
+    "offset": 577440,
+    "length": 144,
+    "type": "int16"
+   },
+   "normal": {
+    "offset": 577728,
+    "length": 144,
+    "type": "int16"
+   },
+   "index": {
+    "offset": 578016,
+    "length": 132,
+    "type": "uint16"
+   },
+   "light": {
+    "offset": 578280,
+    "length": 48,
+    "type": "uint8"
+   },
+   "location": [
+    1.6,
+    1.02,
+    0.6
+   ]
+  },
+  {
+   "name": "lid_mark",
+   "material": "mark",
+   "centre": [
+    5.8e-05,
+    0.032,
+    -0.025201
+   ],
+   "scale": 0.4265447407960892,
+   "position": {
+    "offset": 578328,
+    "length": 2205,
+    "type": "int16"
+   },
+   "normal": {
+    "offset": 582740,
+    "length": 2205,
+    "type": "int16"
+   },
+   "index": {
+    "offset": 587152,
+    "length": 2097,
+    "type": "uint16"
+   },
+   "location": [
+    1.6,
+    1.02,
+    0.6
+   ]
+  },
+  {
+   "name": "mark",
+   "material": "mark",
+   "centre": [
+    -4.299707,
+    0.934,
+    1.999196
+   ],
+   "scale": 0.07602095603942871,
+   "position": {
+    "offset": 591348,
+    "length": 972,
+    "type": "int16"
+   },
+   "normal": {
+    "offset": 593292,
+    "length": 972,
+    "type": "int16"
+   },
+   "index": {
+    "offset": 595236,
+    "length": 954,
+    "type": "uint16"
+   }
+  },
+  {
+   "name": "mask",
+   "material": "board",
+   "centre": [
+    -13.0,
+    0.371,
+    -4.166226
+   ],
+   "scale": 7.789832353591919,
+   "position": {
+    "offset": 597144,
+    "length": 228,
+    "type": "int16"
+   },
+   "normal": {
+    "offset": 597600,
+    "length": 228,
+    "type": "int16"
+   },
+   "index": {
+    "offset": 598056,
+    "length": 138,
+    "type": "uint16"
+   }
+  },
+  {
+   "name": "mat",
+   "material": "mat",
+   "centre": [
+    0.0,
+    0.0,
+    -6.0
+   ],
+   "scale": 75.0,
+   "position": {
+    "offset": 598332,
+    "length": 12,
+    "type": "int16"
+   },
+   "normal": {
+    "offset": 598356,
+    "length": 12,
+    "type": "int16"
+   },
+   "index": {
+    "offset": 598380,
+    "length": 6,
+    "type": "uint16"
+   },
+   "uv": {
+    "offset": 598392,
+    "length": 8,
+    "type": "float32"
+   }
+  },
+  {
+   "name": "mlcc",
+   "material": "mlcc",
+   "centre": [
+    -3.397492,
+    0.55,
+    -2.948496
+   ],
+   "scale": 10.04229187965393,
+   "position": {
+    "offset": 598424,
+    "length": 3672,
+    "type": "int16"
+   },
+   "normal": {
+    "offset": 605768,
+    "length": 3672,
+    "type": "int16"
+   },
+   "index": {
+    "offset": 613112,
+    "length": 1872,
+    "type": "uint16"
+   },
+   "light": {
+    "offset": 616856,
+    "length": 1224,
+    "type": "uint8"
+   }
+  },
+  {
+   "name": "pad",
+   "material": "pad",
+   "centre": [
+    -2.71031,
+    0.613,
+    0.0
+   ],
+   "scale": 10.130310535430908,
+   "position": {
+    "offset": 618080,
+    "length": 7080,
+    "type": "int16"
+   },
+   "normal": {
+    "offset": 632240,
+    "length": 7080,
+    "type": "int16"
+   },
+   "index": {
+    "offset": 646400,
+    "length": 4440,
+    "type": "uint16"
+   }
+  },
+  {
+   "name": "plastic",
+   "material": "plastic",
+   "centre": [
+    -4.542741,
+    1.386,
+    -3.852741
+   ],
+   "scale": 11.487740516662598,
+   "position": {
+    "offset": 655280,
+    "length": 7968,
+    "type": "int16"
+   },
+   "normal": {
+    "offset": 671216,
+    "length": 7968,
+    "type": "int16"
+   },
+   "index": {
+    "offset": 687152,
+    "length": 7476,
+    "type": "uint16"
+   },
+   "light": {
+    "offset": 702104,
+    "length": 2656,
+    "type": "uint8"
+   }
+  },
+  {
+   "name": "plug",
+   "material": "plug",
+   "centre": [
+    -6.520705,
+    1.306,
+    -8.210705
+   ],
+   "scale": 10.10070514678955,
+   "position": {
+    "offset": 704760,
+    "length": 2160,
+    "type": "int16"
+   },
+   "normal": {
+    "offset": 709080,
+    "length": 2160,
+    "type": "int16"
+   },
+   "index": {
+    "offset": 713400,
+    "length": 2160,
+    "type": "uint16"
+   },
+   "light": {
+    "offset": 717720,
+    "length": 720,
+    "type": "uint8"
+   }
+  },
+  {
+   "name": "probe",
+   "material": "shell",
+   "centre": [
+    -6.715038,
+    1.038008,
+    8.978333
+   ],
+   "scale": 4.490676164627075,
+   "position": {
+    "offset": 718440,
+    "length": 6606,
+    "type": "int16"
+   },
+   "normal": {
+    "offset": 731652,
+    "length": 6606,
+    "type": "int16"
+   },
+   "index": {
+    "offset": 744864,
+    "length": 7680,
+    "type": "uint16"
+   },
+   "light": {
+    "offset": 760224,
+    "length": 2202,
+    "type": "uint8"
+   }
+  },
+  {
+   "name": "rubber",
+   "material": "rubber",
+   "centre": [
+    -20.006761,
+    2.079464,
+    -7.411591
+   ],
+   "scale": 42.009657859802246,
+   "position": {
+    "offset": 762428,
+    "length": 7068,
+    "type": "int16"
+   },
+   "normal": {
+    "offset": 776564,
+    "length": 7068,
+    "type": "int16"
+   },
+   "index": {
+    "offset": 790700,
+    "length": 11808,
+    "type": "uint16"
+   },
+   "light": {
+    "offset": 814316,
+    "length": 2356,
+    "type": "uint8"
+   }
+  },
+  {
+   "name": "screen",
+   "material": "screen",
+   "centre": [
+    -2.622912,
+    10.97542,
+    -22.521103
+   ],
+   "scale": 7.7221808433532715,
+   "position": {
+    "offset": 816672,
+    "length": 12,
+    "type": "int16"
+   },
+   "normal": {
+    "offset": 816696,
+    "length": 12,
+    "type": "int16"
+   },
+   "index": {
+    "offset": 816720,
+    "length": 6,
+    "type": "uint16"
+   },
+   "uv": {
+    "offset": 816732,
+    "length": 8,
+    "type": "float32"
+   }
+  },
+  {
+   "name": "shell",
+   "material": "shell",
+   "centre": [
+    4.962667,
+    8.609478,
+    -26.844634
+   ],
+   "scale": 16.89381694793701,
+   "position": {
+    "offset": 816764,
+    "length": 456,
+    "type": "int16"
+   },
+   "normal": {
+    "offset": 817676,
+    "length": 456,
+    "type": "int16"
+   },
+   "index": {
+    "offset": 818588,
+    "length": 900,
+    "type": "uint16"
+   },
+   "light": {
+    "offset": 820388,
+    "length": 152,
+    "type": "uint8"
+   }
+  },
+  {
+   "name": "silk",
+   "material": "silk",
+   "centre": [
+    3.214272,
+    8.612635,
+    -10.422933
+   ],
+   "scale": 15.1946439743042,
+   "position": {
+    "offset": 820540,
+    "length": 4953,
+    "type": "int16"
+   },
+   "normal": {
+    "offset": 830448,
+    "length": 4953,
+    "type": "int16"
+   },
+   "index": {
+    "offset": 840356,
+    "length": 4197,
+    "type": "uint16"
+   }
+  },
+  {
+   "name": "soc_bus",
+   "material": "gold",
+   "centre": [
+    1.6,
+    0.862,
+    0.6
+   ],
+   "scale": 0.8550001084804535,
+   "position": {
+    "offset": 848752,
+    "length": 1440,
+    "type": "int16"
+   },
+   "normal": {
+    "offset": 851632,
+    "length": 1440,
+    "type": "int16"
+   },
+   "index": {
+    "offset": 854512,
+    "length": 1080,
+    "type": "uint16"
+   },
+   "uv": {
+    "offset": 856672,
+    "length": 960,
+    "type": "float32"
+   }
+  },
+  {
+   "name": "steel",
+   "material": "steel",
+   "centre": [
+    0.73689,
+    2.342617,
+    -6.955248
+   ],
+   "scale": 16.242788791656494,
+   "position": {
+    "offset": 860512,
+    "length": 10104,
+    "type": "int16"
+   },
+   "normal": {
+    "offset": 880720,
+    "length": 10104,
+    "type": "int16"
+   },
+   "index": {
+    "offset": 900928,
+    "length": 11004,
+    "type": "uint16"
+   },
+   "light": {
+    "offset": 922936,
+    "length": 3368,
+    "type": "uint8"
+   }
+  },
+  {
+   "name": "tin",
+   "material": "tin",
+   "centre": [
+    -4.585427,
+    1.202,
+    -3.877127
+   ],
+   "scale": 11.500426769256592,
+   "position": {
+    "offset": 926304,
+    "length": 69288,
+    "type": "int16"
+   },
+   "normal": {
+    "offset": 1064880,
+    "length": 69288,
+    "type": "int16"
+   },
+   "index": {
+    "offset": 1203456,
+    "length": 55032,
+    "type": "uint16"
+   },
+   "light": {
+    "offset": 1313520,
+    "length": 23096,
+    "type": "uint8"
+   }
+  },
+  {
+   "name": "trace",
+   "material": "trace",
+   "centre": [
+    0.23125,
+    0.762,
+    0.4675
+   ],
+   "scale": 6.6912500858306885,
+   "position": {
+    "offset": 1336616,
+    "length": 2382,
+    "type": "int16"
+   },
+   "normal": {
+    "offset": 1341380,
+    "length": 2382,
+    "type": "int16"
+   },
+   "index": {
+    "offset": 1346144,
+    "length": 1662,
+    "type": "uint16"
+   }
+  },
+  {
+   "name": "wire_a",
+   "material": "wire_a",
+   "centre": [
+    -8.183359,
+    2.556027,
+    3.529168
+   ],
+   "scale": 3.2962143421173096,
+   "position": {
+    "offset": 1349468,
+    "length": 1404,
+    "type": "int16"
+   },
+   "normal": {
+    "offset": 1352276,
+    "length": 1404,
+    "type": "int16"
+   },
+   "index": {
+    "offset": 1355084,
+    "length": 2652,
+    "type": "uint16"
+   },
+   "light": {
+    "offset": 1360388,
+    "length": 468,
+    "type": "uint8"
+   }
+  },
+  {
+   "name": "wire_b",
+   "material": "wire_b",
+   "centre": [
+    -32.09138,
+    1.46898,
+    -1.7354
+   ],
+   "scale": 27.913045167922974,
+   "position": {
+    "offset": 1360856,
+    "length": 10752,
+    "type": "int16"
+   },
+   "normal": {
+    "offset": 1382360,
+    "length": 10752,
+    "type": "int16"
+   },
+   "index": {
+    "offset": 1403864,
+    "length": 10512,
+    "type": "uint16"
+   },
+   "light": {
+    "offset": 1424888,
+    "length": 3584,
+    "type": "uint8"
+   }
+  },
+  {
+   "name": "wire_c",
+   "material": "wire_c",
+   "centre": [
+    -8.266222,
+    1.964094,
+    4.698038
+   ],
+   "scale": 3.1124355792999268,
+   "position": {
+    "offset": 1428472,
+    "length": 3075,
+    "type": "int16"
+   },
+   "normal": {
+    "offset": 1434624,
+    "length": 3075,
+    "type": "int16"
+   },
+   "index": {
+    "offset": 1440776,
+    "length": 4224,
+    "type": "uint16"
+   },
+   "light": {
+    "offset": 1449224,
+    "length": 1025,
+    "type": "uint8"
+   }
+  }
+ ],
+ "shots": {
+  "protocol": {
+   "position": [
+    -9.5,
+    5.2,
+    -18.0
+   ],
+   "target": [
+    -1.6,
+    1.4,
+    -6.0
+   ],
+   "hfov": 58.716
+  },
+  "binary": {
+   "position": [
+    -34.0,
+    44.0,
+    2.0
+   ],
+   "target": [
+    0.0,
+    44.0,
+    -3.0
+   ],
+   "hfov": 48.455
+  },
+  "hardware": {
+   "position": [
+    -12.0,
+    5.4,
+    10.5
+   ],
+   "target": [
+    -2.2,
+    3.3,
+    -2.6
+   ],
+   "hfov": 60.283
+  },
+  "silicon": {
+   "position": [
+    -24.0,
+    42.0,
+    20.0
+   ],
+   "target": [
+    -5.0,
+    42.0,
+    4.0
+   ],
+   "hfov": 48.455
+  }
+ },
+ "sun": [
+  -0.35221,
+  0.75473,
+  -0.55347
+ ]
+}

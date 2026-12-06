@@ -1,6 +1,7 @@
 ---
 title: UnwantedUser
 description: A network-forensics CTF challenge built around packet analysis.
+level: protocol
 repository: https://github.com/sumitguptaaa/network-ctf---unwanteduser
 status: published
 featured: true

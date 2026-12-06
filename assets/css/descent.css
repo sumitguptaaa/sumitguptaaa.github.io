@@ -1,0 +1,339 @@
+/* One colour in five tones, from black to ice. The 3D scene is mapped onto the same ramp. */
+:root {
+  --black: #010203;
+  --deep: #04171b;
+  --mid: #19555e;
+  --light: #6cb4bb;
+  --hi: #ddf3f1;
+  --display: "Stint Ultra Expanded", "Rockwell", Georgia, serif;
+  --text: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --machine: "Martian Mono", ui-monospace, "DejaVu Sans Mono", monospace;
+  --gutter: clamp(1.1rem, 4vw, 4rem);
+  /* Type sits straight on the scene, so it carries its own dark halo. */
+  --halo: 0 0 0.5em var(--black), 0 0 1.4em var(--black), 0 0 2.6em var(--black);
+}
+
+@font-face {
+  font-family: "Stint Ultra Expanded";
+  src: url("../fonts/stint-ultra-expanded.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Archivo";
+  src: url("../fonts/archivo.woff2") format("woff2");
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Martian Mono";
+  src: url("../fonts/martian-mono.woff2") format("woff2");
+  font-weight: 100 800;
+  font-stretch: 75% 112.5%;
+  font-display: swap;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--black);
+  color: var(--hi);
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--text);
+  font-size: 1rem;
+  line-height: 1.4;
+  text-shadow: var(--halo);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--hi);
+  outline-offset: 4px;
+}
+
+::selection {
+  background: var(--light);
+  color: var(--black);
+  text-shadow: none;
+}
+
+.skip-link {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 10;
+  padding: 0.5rem 0.75rem;
+  background: var(--hi);
+  color: var(--black);
+  text-shadow: none;
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: none;
+}
+
+#stage {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.no-webgl #stage {
+  display: none;
+}
+
+.no-webgl .cover {
+  background: var(--black) var(--still) center / cover no-repeat;
+}
+
+/* The name on the left, the links on the right. */
+.hud {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 3;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: clamp(1rem, 2.6vw, 2.25rem) var(--gutter) 0;
+  pointer-events: none;
+}
+
+.hud a {
+  pointer-events: auto;
+}
+
+.wordmark {
+  margin: 0;
+  font-family: var(--display);
+  font-size: clamp(0.95rem, 1.5vw, 1.4rem);
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.hud-side {
+  display: grid;
+  justify-items: end;
+  gap: 0.5rem;
+}
+
+.hud-nav {
+  display: flex;
+  gap: 1.4rem;
+  font-size: 0.74rem;
+  font-weight: 600;
+  font-stretch: 75%;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--light);
+}
+
+.hud-nav a:hover {
+  color: var(--hi);
+}
+
+main {
+  position: relative;
+  z-index: 1;
+}
+
+/* Cover: the brain has the screen. One line and an arrow sit at the bottom. */
+.cover {
+  position: relative;
+  min-height: 100vh;
+  min-height: 100svh;
+}
+
+/* Plays the whole journey without scrolling. The line shows on the cover only; after that
+   the button is just its sign, play or pause. */
+.autoplay {
+  position: fixed;
+  left: var(--gutter);
+  bottom: clamp(1.25rem, 5vh, 3rem);
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font-family: var(--display);
+  font-size: clamp(0.8rem, 1.05vw, 1rem);
+  letter-spacing: 0.04em;
+  text-shadow: inherit;
+  cursor: pointer;
+}
+
+.autoplay-icon {
+  width: 1.15rem;
+  height: 1.3rem;
+  background: var(--hi);
+  clip-path: polygon(8% 0, 100% 50%, 8% 100%);
+}
+
+.autoplay[aria-pressed="true"] .autoplay-icon {
+  clip-path: polygon(8% 0, 38% 0, 38% 100%, 8% 100%, 8% 0, 62% 0, 92% 0, 92% 100%, 62% 100%, 62% 0);
+}
+
+.autoplay-label {
+  transition: opacity 0.4s ease;
+}
+
+.below .autoplay-label,
+.autoplay[aria-pressed="true"] .autoplay-label {
+  opacity: 0;
+}
+
+.below .autoplay:not([aria-pressed="true"]) .autoplay-icon {
+  opacity: 0.55;
+}
+
+.no-webgl .autoplay {
+  display: none;
+}
+
+.tag {
+  position: absolute;
+  right: var(--gutter);
+  bottom: clamp(1.25rem, 5vh, 3rem);
+  margin: 0;
+  font-family: var(--display);
+  font-size: clamp(0.8rem, 1.05vw, 1rem);
+  letter-spacing: 0.04em;
+}
+
+/* Levels: a few short lines pinned low on the left while the scene moves behind them.
+   --p is the section's progress through the screen, set from the scroll position. */
+.level {
+  min-height: 160vh;
+  padding: 0 var(--gutter);
+}
+
+/* After the last level: room to come back out of the brain. */
+.surface {
+  min-height: 190vh;
+}
+
+.caption {
+  position: fixed;
+  top: 62vh;
+  left: var(--gutter);
+  width: min(calc(100% - 2 * var(--gutter)), 21rem);
+  pointer-events: none;
+}
+
+.level.on .caption {
+  pointer-events: auto;
+}
+
+.caption h2,
+.caption li {
+  --in: calc(0.16 + var(--i, 0) * 0.025);
+  opacity: min(clamp(0, calc((var(--p, 0.5) - var(--in)) * 14), 1), clamp(0, calc((0.86 - var(--p, 0.5)) * 14), 1));
+  transform: translateY(calc((1 - clamp(0, calc((var(--p, 0.5) - var(--in)) * 14), 1)) * 0.7rem));
+}
+
+.caption h2 {
+  margin: 0 0 0.75rem;
+  font-family: var(--display);
+  font-size: clamp(0.95rem, 1.3vw, 1.2rem);
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.entries {
+  display: grid;
+  gap: 0.6rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.entries li {
+  display: grid;
+  gap: 0.1rem;
+}
+
+.entries a,
+.entries li > span:only-child {
+  font-size: 0.95rem;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.entries a:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+}
+
+.kind {
+  font-family: var(--machine);
+  font-size: 0.58rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--light);
+}
+
+@media (max-width: 40rem) {
+  .hud {
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+
+  .hud-side {
+    justify-items: start;
+  }
+
+  .caption {
+    top: 66vh;
+    width: min(calc(100% - 2 * var(--gutter)), 17rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .autoplay {
+    display: none;
+  }
+
+  .caption h2,
+  .caption li {
+    transform: none;
+  }
+}
+
+/* A heading kept for screen readers only. */
+.caption h2.unseen {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}

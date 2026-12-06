@@ -1,0 +1,269 @@
+/* Reading pages: writing, work, about, posts and projects. Same five tones and three faces as
+   the home page (loaded from descent.css), set for long text instead of a moving scene. */
+body.pages {
+  min-height: 100vh;
+  text-shadow: none;
+}
+
+.pages .hud {
+  position: static;
+  pointer-events: auto;
+}
+
+.hud-nav a[aria-current] {
+  color: var(--hi);
+}
+
+.site-content {
+  max-width: calc(44rem + 2 * var(--gutter));
+  margin-inline: auto;
+  padding: clamp(3rem, 11vh, 7rem) var(--gutter) 3rem;
+}
+
+.site-content h1 {
+  margin: 0 0 0.9rem;
+  font-family: var(--display);
+  font-size: clamp(1.45rem, 3.1vw, 2.4rem);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+
+.page-header,
+.article-header {
+  margin-bottom: clamp(2rem, 6vh, 3.5rem);
+}
+
+.page-header p,
+.article-description {
+  max-width: 34rem;
+  margin: 0;
+  color: var(--light);
+  font-size: 1.05rem;
+}
+
+.eyebrow,
+.tag-list,
+.project-links,
+.dated-list time,
+.article-footer,
+.archive-footnote,
+.site-footer {
+  font-family: var(--machine);
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--light);
+}
+
+.eyebrow,
+.project-links,
+.archive-footnote {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.4rem;
+  margin: 0 0 1.1rem;
+}
+
+.tag-list {
+  margin: 1.1rem 0 0;
+}
+
+.site-content a {
+  text-decoration: underline;
+  text-decoration-color: var(--mid);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+}
+
+.site-content a:hover {
+  color: var(--hi);
+  text-decoration-color: var(--hi);
+}
+
+.prose {
+  font-size: 1.04rem;
+  line-height: 1.68;
+  color: #c6dedd;
+}
+
+.prose > * {
+  max-width: 68ch;
+}
+
+.prose p,
+.prose ul,
+.prose ol,
+.prose blockquote,
+.prose pre,
+.prose table {
+  margin: 0 0 1.3em;
+}
+
+.prose h2,
+.prose h3 {
+  margin: 2.6em 0 0.8em;
+  font-family: var(--display);
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.3;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--hi);
+}
+
+.prose h3 {
+  font-size: 0.86rem;
+  color: var(--light);
+}
+
+.prose strong {
+  color: var(--hi);
+  font-weight: 600;
+}
+
+.prose li {
+  margin-bottom: 0.35em;
+}
+
+.prose li::marker {
+  color: var(--mid);
+}
+
+.prose code {
+  font-family: var(--machine);
+  font-size: 0.84em;
+  color: var(--hi);
+}
+
+.prose pre {
+  max-width: none;
+  padding: 1rem 0 1rem 1.1rem;
+  overflow-x: auto;
+  border-left: 1px solid var(--mid);
+  line-height: 1.55;
+}
+
+.prose pre code {
+  color: #a9d3d5;
+}
+
+.prose blockquote {
+  padding-left: 1.1rem;
+  border-left: 1px solid var(--light);
+  color: var(--light);
+}
+
+.prose table {
+  max-width: none;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+
+.prose th,
+.prose td {
+  padding: 0.5rem 1.4rem 0.5rem 0;
+  border-bottom: 1px solid var(--deep);
+  text-align: left;
+  vertical-align: top;
+}
+
+.prose th {
+  font-family: var(--machine);
+  font-size: 0.66rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--light);
+  border-bottom-color: var(--mid);
+}
+
+.prose img {
+  max-width: 100%;
+  height: auto;
+}
+
+.prose hr {
+  margin: 2.6em 0;
+  border: 0;
+  border-top: 1px solid var(--deep);
+}
+
+/* Lists of posts and projects. */
+.archive-year h2,
+.tag-archive h2 {
+  margin: 2.4em 0 0.9em;
+  font-family: var(--machine);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  color: var(--light);
+}
+
+.archive-year:first-child h2,
+.tag-archive:first-child h2 {
+  margin-top: 0;
+}
+
+.dated-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.dated-list li {
+  display: grid;
+  grid-template-columns: 6.5rem 1fr;
+  gap: 1rem;
+  align-items: baseline;
+  margin: 0 0 0.7rem;
+  color: var(--hi);
+}
+
+.project-summary {
+  margin-bottom: 2.4rem;
+}
+
+.project-summary h2 {
+  margin: 0 0 0.4rem;
+}
+
+.project-summary p {
+  margin: 0 0 0.6rem;
+}
+
+.article-footer,
+.archive-footnote {
+  margin-top: 3.5rem;
+}
+
+.site-footer {
+  max-width: calc(44rem + 2 * var(--gutter));
+  margin-inline: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.6rem 1.4rem;
+  padding: 2rem var(--gutter) clamp(1.25rem, 5vh, 3rem);
+  color: var(--mid);
+}
+
+.site-footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.4rem;
+  color: var(--light);
+}
+
+.site-footer a:hover {
+  color: var(--hi);
+}
+
+@media (max-width: 34rem) {
+  .dated-list li {
+    grid-template-columns: 1fr;
+    gap: 0.1rem;
+  }
+}

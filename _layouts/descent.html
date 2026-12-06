@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="{{ site.lang | default: 'en' }}">
+  <head>
+    {% include head.html %}
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="{{ '/assets/fonts/stint-ultra-expanded.woff2' | relative_url }}">
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="{{ '/assets/fonts/archivo.woff2' | relative_url }}">
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "{{ '/assets/vendor/three/three.module.min.js' | relative_url }}",
+          "three/addons/": "{{ '/assets/vendor/three/addons/' | relative_url }}"
+        }
+      }
+    </script>
+    <noscript><style>.cover { background: #010203 url("{{ '/assets/descent/cover-still.jpg' | relative_url }}") center / cover no-repeat; }</style></noscript>
+  </head>
+  <body class="descent">
+    <a class="skip-link" href="#model">Skip to content</a>
+
+    <canvas id="stage" aria-hidden="true"
+            data-brain="{{ '/assets/descent/brain' | relative_url }}"
+            data-levels="{{ '/assets/descent' | relative_url }}"
+            data-still="{{ '/assets/descent/cover-still.jpg' | relative_url }}"></canvas>
+
+    <header class="hud">
+      <h1 class="wordmark"><a href="{{ '/' | relative_url }}">Sumit Gupta</a></h1>
+      <div class="hud-side">
+        <nav class="hud-nav" aria-label="Primary">
+          <a href="{{ '/writing/' | relative_url }}">Writing</a>
+          <a href="{{ '/projects/' | relative_url }}">Work</a>
+          <a href="{{ '/about/' | relative_url }}">About</a>
+        </nav>
+      </div>
+    </header>
+
+    <button class="autoplay" type="button" aria-pressed="false">
+      <span class="autoplay-icon" aria-hidden="true"></span>
+      <span class="autoplay-label">Trace a thought</span>
+    </button>
+
+    <main>
+      <section class="cover" id="cover" data-depth="0" data-name="Cover">
+        <p class="tag">below the abstraction.</p>
+      </section>
+
+      {% for level in site.data.levels %}
+        {% assign level_posts = site.posts | where: "level", level.id %}
+        {% assign level_projects = site.projects | where: "level", level.id | sort: "order" %}
+        <section class="level" id="{{ level.id }}" data-depth="{{ forloop.index }}" data-name="{{ level.name }}" aria-labelledby="{{ level.id }}-title">
+          <div class="caption">
+            <h2 id="{{ level.id }}-title" style="--i: 0"{% if level.contact %} class="unseen"{% endif %}>{{ level.name }}</h2>
+            {% assign line = 0 %}
+            {% if level.contact %}
+              <ul class="entries">
+                <li style="--i: 1"><a href="https://github.com/{{ site.github_username }}">GitHub</a></li>
+                <li style="--i: 2"><a href="{{ site.linkedin_url }}">LinkedIn</a></li>
+                <li style="--i: 3"><a href="{{ site.x_url }}">X</a></li>
+                <li style="--i: 4"><span>{{ site.email }}</span></li>
+              </ul>
+            {% else %}
+              <ul class="entries">
+                {% if level.note %}
+                  {% assign line = 1 %}
+                  <li style="--i: 1"><span>{{ level.note }}</span></li>
+                {% endif %}
+                {% for post in level_posts %}
+                  {% assign line = line | plus: 1 %}
+                  <li style="--i: {{ line }}"><span class="kind">Blog</span><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+                {% endfor %}
+                {% for project in level_projects %}
+                  {% assign line = line | plus: 1 %}
+                  <li style="--i: {{ line }}"><span class="kind">Project</span><a href="{{ project.url | relative_url }}">{{ project.title }}</a></li>
+                {% endfor %}
+              </ul>
+            {% endif %}
+          </div>
+        </section>
+      {% endfor %}
+
+      <section class="surface" data-depth="0" data-name="Surface" aria-hidden="true"></section>
+    </main>
+
+    <script type="module" src="{{ '/assets/js/descent/main.js' | relative_url }}"></script>
+  </body>
+</html>

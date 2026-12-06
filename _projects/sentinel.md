@@ -1,6 +1,7 @@
 ---
 title: SENTINEL
 description: Passive monitoring and rule-based detection for MAVLink communication streams.
+level: protocol
 repository: https://github.com/sumitguptaaa/SENTINEL
 status: active
 featured: true

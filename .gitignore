@@ -3,3 +3,8 @@ _site/
 .jekyll-metadata
 .bundle/
 vendor/bundle/
+
+# Blender sources and working files stay on this machine.
+_blender/
+node_modules/
+.claude/

@@ -1,0 +1,81 @@
+{
+ "scale": 2.1513367305235285,
+ "sizeMax": 0.03,
+ "armBrightMax": 0.62,
+ "pathMax": 1.3027563110052662,
+ "dustPosition": {
+  "offset": 0,
+  "length": 100500,
+  "type": "int16"
+ },
+ "dustSize": {
+  "offset": 201000,
+  "length": 33500,
+  "type": "uint8"
+ },
+ "dustBright": {
+  "offset": 234500,
+  "length": 33500,
+  "type": "uint8"
+ },
+ "somaPosition": {
+  "offset": 268000,
+  "length": 1596,
+  "type": "int16"
+ },
+ "somaSize": {
+  "offset": 271192,
+  "length": 532,
+  "type": "uint8"
+ },
+ "somaBright": {
+  "offset": 271724,
+  "length": 532,
+  "type": "uint8"
+ },
+ "armA": {
+  "offset": 272256,
+  "length": 55848,
+  "type": "int16"
+ },
+ "armB": {
+  "offset": 383952,
+  "length": 55848,
+  "type": "int16"
+ },
+ "armBrightA": {
+  "offset": 495648,
+  "length": 18616,
+  "type": "uint8"
+ },
+ "armBrightB": {
+  "offset": 514264,
+  "length": 18616,
+  "type": "uint8"
+ },
+ "armPathA": {
+  "offset": 532880,
+  "length": 18616,
+  "type": "uint16"
+ },
+ "armPathB": {
+  "offset": 570112,
+  "length": 18616,
+  "type": "uint16"
+ },
+ "armSeed": {
+  "offset": 607344,
+  "length": 18616,
+  "type": "uint8"
+ },
+ "somaSeed": {
+  "offset": 625960,
+  "length": 532,
+  "type": "uint8"
+ },
+ "counts": {
+  "dust": 33500,
+  "somas": 532,
+  "segments": 18616
+ }
+}
