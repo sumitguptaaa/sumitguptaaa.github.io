@@ -1,0 +1,19 @@
+# The levels of the descent, top to bottom. Posts and projects join a level
+# through `level: <id>` in their front matter. A `note` is a plain line under the name.
+
+- id: model
+  name: Model
+  note: AI/LLM Security
+
+- id: protocol
+  name: Protocol
+
+- id: binary
+  name: Binary
+
+- id: hardware
+  name: Hardware
+
+- id: console
+  name: Console
+  contact: true

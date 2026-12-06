@@ -9,11 +9,11 @@ layout: default
   <header class="article-header">
     <p class="eyebrow">
       <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%Y-%m-%d' }}</time>
-      <span aria-hidden="true">&middot;</span>
+      
       <span>{{ reading_minutes }} min</span>
-      {% if page.platform %}<span aria-hidden="true">&middot;</span><span>{{ page.platform }}</span>{% endif %}
-      {% if page.difficulty %}<span aria-hidden="true">&middot;</span><span>{{ page.difficulty }}</span>{% endif %}
-      {% if page.status %}<span aria-hidden="true">&middot;</span><span>{{ page.status }}</span>{% endif %}
+      {% if page.platform %}<span>{{ page.platform }}</span>{% endif %}
+      {% if page.difficulty %}<span>{{ page.difficulty }}</span>{% endif %}
+      {% if page.status %}<span>{{ page.status }}</span>{% endif %}
     </p>
     <h1>{{ page.title }}</h1>
     {% if page.description %}<p class="article-description">{{ page.description }}</p>{% endif %}
@@ -29,6 +29,6 @@ layout: default
   </div>
 
   <footer class="article-footer">
-    <a href="{{ '/writing/' | relative_url }}">&larr; writing</a>
+    <a href="{{ '/writing/' | relative_url }}">Back to writing</a>
   </footer>
 </article>

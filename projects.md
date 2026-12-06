@@ -11,7 +11,7 @@ permalink: /projects/
   <article class="project-summary">
     <h2><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h2>
     <p>{{ project.description }}</p>
-    <p class="project-links"><span>{{ project.status }}</span> · <a href="{{ project.repository }}">github</a></p>
+    <p class="project-links"><span>{{ project.status }}</span> <a href="{{ project.repository }}">GitHub</a></p>
   </article>
 {% endfor %}
 </div>

@@ -20,4 +20,4 @@ permalink: /writing/
 </section>
 {% endfor %}
 
-<p class="archive-footnote"><a href="{{ '/writing/tags/' | relative_url }}">browse by tag</a> · <a href="{{ '/feed.xml' | relative_url }}">rss</a></p>
+<p class="archive-footnote"><a href="{{ '/writing/tags/' | relative_url }}">Browse by tag</a> <a href="{{ '/feed.xml' | relative_url }}">RSS</a></p>

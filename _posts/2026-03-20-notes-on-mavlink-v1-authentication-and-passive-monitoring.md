@@ -2,6 +2,7 @@
 title: "Notes on MAVLink v1 Authentication and Passive Monitoring"
 date: 2026-03-20
 description: "A short note on the trust problem in unsigned MAVLink v1 traffic and the role of passive monitoring."
+level: protocol
 tags:
   - uav
   - research
