@@ -1,13 +1,13 @@
 ---
 layout: default
+place: read
 ---
-
-<article class="page">
-  <header class="page-header">
+<main id="main" class="page">
+  <i class="run" data-run="right"><i class="perch" data-face="l"></i></i>
+  <article>
     <h1>{{ page.title }}</h1>
-    {% if page.description %}<p>{{ page.description }}</p>{% endif %}
-  </header>
-  <div class="prose">
+    {% if page.description and page.layout == 'page' %}<p class="lead">{{ page.description }}</p>{% endif %}
     {{ content }}
-  </div>
-</article>
+  </article>
+</main>
+{% include foot.html %}

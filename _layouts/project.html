@@ -1,18 +1,19 @@
 ---
 layout: default
+place: project
 ---
-
-<article class="article project-page">
-  <header class="article-header">
-    <p class="eyebrow"><span>Project</span>{% if page.status %}<span>{{ page.status }}</span>{% endif %}</p>
-    <h1>{{ page.title }}</h1>
-    <p class="article-description">{{ page.description }}</p>
-    {% if page.repository %}<p><a href="{{ page.repository }}">Repository</a></p>{% endif %}
-  </header>
-  <div class="prose">
+{% assign all = site.projects | sort: 'order' %}{% assign n = 0 %}{% for q in all %}{% if q.url == page.url %}{% assign n = forloop.index0 %}{% endif %}{% endfor %}
+{% assign m = n | plus: 1 | modulo: all.size %}{% assign next = all[m] %}
+<main id="main" class="page">
+  {% include part.html of=page side='a' head='h1' here=true %}
+  <article>
+    <div class="text">
     {{ content }}
+    </div>
+  </article>
+  <div class="end">
+    <i class="run" data-run><i class="perch" data-face="l"></i></i>
+    {% if all.size > 1 %}<p class="keys"><a class="go" href="{{ next.url | relative_url }}">Next: {{ next.title }}</a></p>{% endif %}
   </div>
-  <footer class="article-footer">
-    <a href="{{ '/projects/' | relative_url }}">Back to work</a>
-  </footer>
-</article>
+</main>
+{% include foot.html %}

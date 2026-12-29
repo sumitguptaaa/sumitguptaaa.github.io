@@ -1,0 +1,39 @@
+---
+layout: default
+place: home
+---
+<main id="main">
+  <section class="hero">
+    <canvas role="img" aria-label="Sumit Gupta in light bulbs, and next to it a crow."></canvas>
+    <h1 class="sr">Sumit Gupta</h1>
+    <i class="run" data-run="right" data-curl="46"><i class="perch" data-roof></i></i>
+    <button class="loose" type="button" aria-label="A loose bulb"></button>
+    <div class="words">
+      <p>{{ site.description }}</p>
+      <p class="keys"><button type="button" data-again>Play the film</button></p>
+    </div>
+    <div class="film" hidden>
+      <video muted playsinline preload="none" disablepictureinpicture></video>
+      <p class="keys"><button type="button" data-sound>Sound on</button> <button type="button" data-skip>Skip</button></p>
+    </div>
+  </section>
+  {% assign projects = site.projects | sort: 'order' %}
+  {% for project in projects %}{% assign odd = forloop.index0 | modulo: 2 %}{% if odd == 0 %}{% assign side = 'a' %}{% else %}{% assign side = 'b' %}{% endif %}
+  {% include part.html of=project side=side head='h2' %}
+  {% endfor %}
+  <section class="notes">
+    <h2><i class="perch" data-face="r"></i><a href="{{ '/writing/' | relative_url }}">Writing</a></h2>
+    <div>
+      {% include posts.html of=site.posts most=3 %}
+      <p class="keys"><a class="go" href="{{ '/writing/' | relative_url }}">All writing</a></p>
+    </div>
+  </section>
+  <section class="deep">
+    <a class="thing" href="{{ '/about/' | relative_url }}" data-through tabindex="-1" aria-hidden="true"><canvas data-pics="stairs/0 stairs/0-1 stairs/0-2" width="1280" height="640"></canvas></a>
+    <i class="run" data-run="right"><i class="perch" data-face="r"></i></i>
+    <div class="words">
+      <h2><a href="{{ '/about/' | relative_url }}" data-through>Mostly interested in what happens below the abstraction.</a></h2>
+      {% include links.html %}
+    </div>
+  </section>
+</main>

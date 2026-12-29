@@ -1,0 +1,19 @@
+<header class="nav">
+  <a class="me" href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Sumit Gupta</a>
+  <nav aria-label="Pages">
+    <a href="{{ '/projects/' | relative_url }}"{% if page.url contains '/projects/' %} aria-current="page"{% endif %}>Projects</a>
+    <a href="{{ '/writing/' | relative_url }}"{% if page.url contains '/writing/' %} aria-current="page"{% endif %}>Writing</a>
+    <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
+  </nav>
+</header>
+<button class="bulb" type="button" aria-pressed="true" aria-label="Lights" title="Lights off">
+  <svg viewBox="0 0 48 118" aria-hidden="true">
+    <path class="wire" d="M24.4-6C23.6 12 25.6 28 24 47M25.2-6c-.6 20 .8 34-.6 52"/>
+    <path class="glass" d="M18.6 63.4c-1.2 7-8.8 10.8-8.6 21 .2 8.400 6.200 14.400 14 14.400s13.900-6.200 13.900-14.600c0-10-7.300-14.200-8.500-20.900"/>
+    <path class="glass thin" d="M17.700 64.200c-1.400 7.200-9.300 10-8.900 20.600M39.100 82.200c.7 9.800-6.400 17.600-15 17.400"/>
+    <path class="cap" d="M17.600 47.500l12.900-.4.300 16.200-13.100.4z"/>
+    <path class="turns" d="M16.800 51.600l14.500-1.300M16.900 55.600l14.500-1.300M17 59.600l14.400-1.300"/>
+    <path class="hot" d="M20.900 66.500l-1.700 13.700 2.700-3.100 2 3.300 2.200-3.300 2.500 3.200-1.500-14"/>
+    <path class="rays" d="M3.500 84.500l-5-.6M7 98.500l-3.800 3.300M24 105.500l.2 5.600M41 98.700l3.800 3.500M44.600 84.300l5-.4"/>
+  </svg>
+</button>

@@ -1,9 +1,21 @@
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#010203">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
 <meta name="color-scheme" content="dark">
 {% seo %}
 {% feed_meta %}
 <link rel="icon" type="image/png" sizes="128x128" href="{{ '/assets/images/favicon.png' | relative_url }}">
-<link rel="stylesheet" href="{{ '/assets/css/descent.css' | relative_url }}">
-{% unless page.layout == 'descent' %}<link rel="stylesheet" href="{{ '/assets/css/pages.css' | relative_url }}">{% endunless %}
+<link rel="preload" href="{{ '/assets/fonts/spartan-bold.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+<script>
+  // Before anything is drawn: is the light on, and did we come here through a door?
+  (function (r) {
+    r.classList.remove('nojs');
+    try {
+      if (sessionStorage.lights === 'out') r.classList.add('out');
+      var at = JSON.parse(sessionStorage.through || 'null'); sessionStorage.removeItem('through');
+      if (at) { r.style.setProperty('--tx', at[0] + 'px'); r.style.setProperty('--ty', at[1] + 'px'); }
+      addEventListener('pagereveal', function (e) { var v = e.viewTransition; if (!v) return; v.ready.catch(function () {}); v.finished.catch(function () {}); if (at) v.types.add('through'); });
+    } catch (e) {}
+  })(document.documentElement);
+</script>
