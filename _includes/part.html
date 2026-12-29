@@ -1,0 +1,16 @@
+{%- comment -%} One project: a thing that stands on the thread, and a few words.
+of = the project, side = a (thing on the left) or b, head = h1 or h2, here = we are on the project's own page. Which thing it is stands in the project's file as `scene`; without one there are only the words. {%- endcomment -%}
+{% assign p = include.of %}
+<section class="part {{ include.side }} {{ p.scene }}"{% if p.scene %} data-scene="{{ p.scene }}"{% endif %}>
+  <div class="stand">
+    {% if p.scene %}<{% if include.here %}div{% else %}a href="{{ p.url | relative_url }}" data-through tabindex="-1" aria-hidden="true"{% endif %} class="thing">
+      {% if p.scene == 'jars' %}<video data-name="jars" width="1080" height="488" poster="{{ '/assets/ink/jars.webp' | relative_url }}" muted loop playsinline preload="none"></video><i class="perch" data-face="r"></i>{% elsif p.scene == 'horns' %}<canvas width="704" height="718"></canvas>{% else %}<canvas width="1000" height="640"></canvas>{% endif %}
+    </{% if include.here %}div{% else %}a{% endif %}>{% endif %}
+    <i class="run" data-run{% if p.scene == 'sheet' %} data-curl="58"{% endif %}>{% unless p.scene == 'jars' %}<i class="perch" data-face="{% if include.side == 'a' %}l{% else %}r{% endif %}"></i>{% endunless %}</i>
+  </div>
+  <div class="words">
+    <{{ include.head }}>{% if include.here %}{{ p.title }}{% else %}<a href="{{ p.url | relative_url }}" data-through>{{ p.title }}</a>{% endif %}</{{ include.head }}>
+    <p>{{ p.description }}</p>
+    <p class="keys">{% unless include.here %}<a class="go" href="{{ p.url | relative_url }}" data-through>Read more</a> {% endunless %}<a class="go" href="{{ p.repository }}">Code</a></p>
+  </div>
+</section>

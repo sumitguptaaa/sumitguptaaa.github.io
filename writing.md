@@ -1,23 +1,9 @@
 ---
 layout: page
-title: writing
+title: Writing
 description: Technical notes and research, arranged chronologically.
 permalink: /writing/
 ---
+{% include posts.html of=site.posts %}
 
-{% assign posts_by_year = site.posts | group_by_exp: 'post', "post.date | date: '%Y'" %}
-{% for year in posts_by_year %}
-<section class="archive-year" aria-labelledby="year-{{ year.name }}">
-  <h2 id="year-{{ year.name }}">{{ year.name }}</h2>
-  <ol class="dated-list">
-    {% for post in year.items %}
-      <li>
-        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%b %d' }}</time>
-        <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-      </li>
-    {% endfor %}
-  </ol>
-</section>
-{% endfor %}
-
-<p class="archive-footnote"><a href="{{ '/writing/tags/' | relative_url }}">Browse by tag</a> <a href="{{ '/feed.xml' | relative_url }}">RSS</a></p>
+<p class="more"><a class="go" href="{{ '/writing/tags/' | relative_url }}">By subject</a> <a class="go" href="{{ '/feed.xml' | relative_url }}">RSS</a></p>

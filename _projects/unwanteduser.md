@@ -6,6 +6,7 @@ repository: https://github.com/sumitguptaaa/network-ctf---unwanteduser
 status: published
 featured: true
 order: 2
+scene: sheet
 ---
 
 ## Challenge

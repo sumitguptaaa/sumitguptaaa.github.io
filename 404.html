@@ -1,9 +1,13 @@
 ---
-layout: page
-title: 404
+layout: default
+place: nothing
+title: "404"
 description: Nothing exists at this address.
 permalink: /404.html
+sitemap: false
 ---
-
-<p>nothing here.</p>
-<p><a href="{{ '/' | relative_url }}">go home</a></p>
+<main id="main" class="nothing">
+  <canvas data-pics="door/none-0 door/none-1 door/none-2" width="500" height="500" aria-hidden="true"></canvas>
+  <i class="run" data-run="right"><i class="perch" data-face="r"></i></i>
+  <div class="words"><h1>404</h1><p>{{ page.description }}</p><p class="keys"><a class="go" href="{{ '/' | relative_url }}">Go home</a></p></div>
+</main>

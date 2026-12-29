@@ -1,34 +1,21 @@
 ---
 layout: default
+place: read
 ---
-
-{% assign word_count = content | number_of_words %}
-{% assign reading_minutes = word_count | divided_by: 200 | plus: 1 %}
-
-<article class="article">
-  <header class="article-header">
-    <p class="eyebrow">
-      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%Y-%m-%d' }}</time>
-      
-      <span>{{ reading_minutes }} min</span>
-      {% if page.platform %}<span>{{ page.platform }}</span>{% endif %}
-      {% if page.difficulty %}<span>{{ page.difficulty }}</span>{% endif %}
-      {% if page.status %}<span>{{ page.status }}</span>{% endif %}
-    </p>
+<main id="main" class="page">
+  <i class="run" data-run="right"><i class="perch" data-face="l"></i></i>
+  <article>
+    <p class="when"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time></p>
     <h1>{{ page.title }}</h1>
-    {% if page.description %}<p class="article-description">{{ page.description }}</p>{% endif %}
-    {% if page.tags %}
-      <p class="tag-list" aria-label="Tags">
-        {% for tag in page.tags %}{% assign tag_slug = tag | slugify %}<a href="{{ '/writing/tags/' | relative_url }}#{{ tag_slug }}">{{ tag }}</a>{% unless forloop.last %}<span aria-hidden="true">, </span>{% endunless %}{% endfor %}
-      </p>
-    {% endif %}
-  </header>
-
-  <div class="prose">
+    {% if page.description %}<p class="lead">{{ page.description }}</p>{% endif %}
+    <div class="text">
     {{ content }}
+    </div>
+  </article>
+  <div class="end">
+    <i class="run" data-run="left"><i class="perch" data-face="r"></i></i>
+    {% if page.tags.size > 0 %}<p class="tags">{% for tag in page.tags %}<a href="{{ '/writing/tags/' | relative_url }}#{{ tag | slugify }}">{{ tag }}</a> {% endfor %}</p>{% endif %}
+    <p class="keys">{% if page.previous %}<a class="go" href="{{ page.previous.url | relative_url }}">{{ page.previous.title }}</a> {% endif %}{% if page.next %}<a class="go" href="{{ page.next.url | relative_url }}">{{ page.next.title }}</a> {% endif %}<a class="go" href="{{ '/writing/' | relative_url }}">All writing</a></p>
   </div>
-
-  <footer class="article-footer">
-    <a href="{{ '/writing/' | relative_url }}">Back to writing</a>
-  </footer>
-</article>
+</main>
+{% include foot.html %}

@@ -1,32 +1,12 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    {% include head.html %}
-  </head>
-  <body class="pages">
-    <a class="skip-link" href="#content">Skip to content</a>
-
-    <header class="hud">
-      <p class="wordmark"><a href="{{ '/' | relative_url }}">Sumit Gupta</a></p>
-      <nav class="hud-nav" aria-label="Primary">
-        <a{% if page.url == '/writing/' or page.layout == 'post' %} aria-current="page"{% endif %} href="{{ '/writing/' | relative_url }}">Writing</a>
-        <a{% if page.url == '/projects/' or page.layout == 'project' %} aria-current="page"{% endif %} href="{{ '/projects/' | relative_url }}">Work</a>
-        <a{% if page.url == '/about/' %} aria-current="page"{% endif %} href="{{ '/about/' | relative_url }}">About</a>
-      </nav>
-    </header>
-
-    <main id="content" class="site-content">
-      {{ content }}
-    </main>
-
-    <footer class="site-footer">
-      <span>&copy; {{ site.time | date: '%Y' }} Sumit Gupta</span>
-      <nav aria-label="Contact">
-        <a href="https://github.com/{{ site.github_username }}">GitHub</a>
-        <a href="{{ site.linkedin_url }}">LinkedIn</a>
-        <a href="{{ site.x_url }}">X</a>
-        <span>{{ site.email }}</span>
-      </nav>
-    </footer>
-  </body>
+<html lang="{{ site.lang }}" class="nojs">
+<head>
+{% include head.html %}
+</head>
+{% assign place = page.place | default: layout.place | default: 'read' %}<body class="at-{{ place }}{% if place == 'home' %} wait{% endif %}" data-page="{{ place }}" data-base="{{ '/assets/' | relative_url }}">
+<a class="skip" href="#main">Skip to the text</a>
+{% include nav.html %}
+{{ content }}
+<script type="module" src="{{ '/assets/js/site.js' | relative_url }}"></script>
+</body>
 </html>
